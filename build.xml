@@ -116,6 +116,7 @@
         <copy todir="${pluginContents}">
             <fileset dir="${pluginBase}">
                 <include name="manifest.xml"/>
+                <include name="LICENSE"/>
                 <include name="db/**"/>
                 <include name="import/**"/>
                 <include name="ui/**"/>
