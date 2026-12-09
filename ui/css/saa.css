@@ -1,0 +1,12 @@
+.saa-cell{white-space:nowrap}
+.saa-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid #172a45;border-radius:4px;background:#fff;color:#172a45;font-weight:bold;font-size:12px;padding:4px 10px;min-height:28px;cursor:pointer}
+.saa-btn:hover{background:#172a45;color:#fff}
+.saa-btn:focus-visible{outline:3px solid #e59400;outline-offset:1px}
+.saa-btn:disabled{background:#eef1f6;color:#172a45;cursor:progress}
+.saa-btn svg{width:14px;height:14px}
+.saa-btn:disabled svg{animation:saa-spin .9s linear infinite}
+@keyframes saa-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.saa-btn:disabled svg{animation:none}}
+.saa-msg{margin-left:10px;font-weight:bold;white-space:normal}
+.saa-ok{color:#1d7f45}
+.saa-err{color:#b53325}

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE sailpoint PUBLIC "sailpoint.dtd" "sailpoint.dtd">
+<sailpoint>
+  <SPRight name="SingleAccountAggregation" displayName="Single Account Aggregation">
+    <Description>Refresh one account from the target system on the identity page</Description>
+  </SPRight>
+  <Capability name="SingleAccountAggregation" displayName="Single Account Aggregation">
+    <Description>Allows refreshing one account from the target system</Description>
+    <RightRefs>
+      <Reference class="sailpoint.object.SPRight" name="SingleAccountAggregation"/>
+    </RightRefs>
+  </Capability>
+</sailpoint>
