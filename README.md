@@ -2,6 +2,20 @@
 
 A SailPoint IdentityIQ plugin that adds a **Refresh** button to each row of an identity's **Application Accounts** tab. It aggregates that one account from the target system, without running a rule from the debug page.
 
+## Screenshots
+
+Refresh button on each row of **Application Accounts**:
+
+![Application Accounts tab with a Refresh button per account](docs/images/application-accounts.png)
+
+While the account is being aggregated:
+
+![Refresh in progress](docs/images/refresh-in-progress.png)
+
+After success, *Last Refresh* updates in the row:
+
+![Refresh succeeded](docs/images/refresh-success.png)
+
 ## Features
 
 - Per-account button with progress, success and error messages; *Last Refresh* and *Status* update in the row.
