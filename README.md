@@ -55,7 +55,7 @@ Returns `{"success":true,"lastRefresh":"…","status":"Active"}` or `{"success":
 
 ## Known limits
 
-- Not yet verified in a running IdentityIQ.
+- Verified working in a running IdentityIQ instance (1.0.0).
 - The server does not check identity scope: anyone with the right can refresh any account whose ID they have.
 - The updated status label is English only.
 - The application's connector must support fetching a single account.
